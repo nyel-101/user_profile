@@ -5,6 +5,7 @@ A project repository for user_profile.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 - `user_profile.py`
